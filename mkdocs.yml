@@ -1,0 +1,11 @@
+site_name: DevOps Operations Handbook
+site_description: Учебная документация по DevOps
+site_author: Калугин Никита Александрович
+repo_url: https://github.com/welcometoforeverr/devops-docs
+theme:
+  name: mkdocs
+  locale: ru
+nav:
+  - Главная: index.md
+  - Эксплуатация: runbook.md
+  - Журнал инцидентов: incidents.md
